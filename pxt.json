@@ -15,7 +15,8 @@
         "arcade-mini-menu": "github:riknoll/arcade-mini-menu#v0.0.1",
         "arcade-screen-transitions": "github:riknoll/arcade-screen-transitions#v0.1.0",
         "Color Fading": "github:jwunderl/pxt-color#v0.2.3",
-        "pxt-scaling": "github:jwunderl/pxt-scaling#v0.1.0"
+        "pxt-scaling": "github:jwunderl/pxt-scaling#v0.1.0",
+        "controller": "*"
     },
     "files": [
         "main.blocks",
